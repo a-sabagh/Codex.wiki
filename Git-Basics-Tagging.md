@@ -17,8 +17,10 @@ sample of message : "first release"
 tag was created but not push in your remote. push tags is latest action.
 ## Delete tag
 To delete a tag on your local repository you can use this command:
-`
+```
 $ git tag -d <tagname>
-`
+```
 tag was removed from local repository but not from remote server. in order to remove from your sever run this command:
-`git push origin --delete <tagname>`
+```
+git push origin --delete <tagname>
+```
