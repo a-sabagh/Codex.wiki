@@ -24,7 +24,7 @@ $ git tag -d <tagname>
 ```
 tag was removed from local repository but not from remote server. in order to remove from your sever run this command:
 ```
-$ git push origin --delete <tagname>
+$ git push <remotename> --delete <tagname>
 ```
 # List tags
 you can show all tags like branch by using this command (show tags annotation):
